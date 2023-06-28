@@ -9,7 +9,7 @@ image: /images/bctechdays2023.svg
 Another edition of BC Tech Days has concluded. Unfortunatelly I couldn't make it this year, but "luckily all sessions are recorded!". <br><br> That's what we all say, but who then actually takes the time to watch any of them? Not many. <br><br>We all love learning new things, but it's not really surprising that it's hard to find the 29 hours to watch all the sessions and the keynote recording.<br><br> This year, that's exactly what I did. I went through every recording, and wrote a summary of each session, to give everyone who missed the live event a better understanding of what was actually shared and give you an easier time deciding which of the recording you want to watch. I've grouped the sessions, to make it easier for you to find the sessions worth watching if you're only interested in a specific area.
 
 ## List of sessions
-### Opening Keynote
+### [Opening Keynote](#opening-keynote-1)
 ### AI 
 - Microsoft Presents: Introducing Microsoft Dynamics 365 Copilot
 - Smarter Apps in Less Time: Copilot and ChatGPT Integration for BC Developers
@@ -26,7 +26,7 @@ Another edition of BC Tech Days has concluded. Unfortunatelly I couldn't make it
 
 ### Upgrade
 - Microsoft Presents: What's new in cloud migration and upgrade
-- Challenges and Best practices for upgrading to the latest Business Central on Cloud
+- [Challenges and Best practices for upgrading to the latest Business Central on Cloud](#challenges-and-best-practices-for-upgrading-to-the-latest-business-central-on-cloud)
 
 ### Client
 - Microsoft Presents: What's new in Business Central clients for AL developers
@@ -63,16 +63,18 @@ Vincent took the stage again, to share where we're at with the Open-Source BaseA
 
 ## Challenges and Best practices for upgrading to the latest Business Central on Cloud
 ### Presenters: Stefan and Nemanja<br>
-Stefan and Nemanja took the stage to present the benefits and challenges of moving to the cloud. They highlighted the factors to consider when deciding to upgrade, such as version support, access to new features, code base complexity, database size, importance of customizations, and AddOn SaaS compatibility.
+Stefan and Nemanja took the stage to present why and how to move to the cloud and what challenges we can expect during the process.
 
-During the session, they discussed the different migration paths, including transitioning from a classic client to BC Online and upgrading from a previous BC version to the cloud. They provided a comprehensive overview of the process, covering C/AL to AL code upgrade, extension conversion, and data migration.
+They showed when the right moment to upgrade is, paying attention to whether your version is not supported, if you want the new features, if the code base is easy or difficult to upgrade, how big your database is, how important the customizations are for your business processes, and whether add-ons are already SaaS supported or if the WebClient is "good enough" for you.
 
-Throughout the upgrades, they encountered common issues, including server files, DotNet implementation, key management, modified standard functions, report dataset modifications, table relation adjustments, system table considerations, direct printing challenges, SQL access handling, RunOnClient usage, and obsolete functionality.
+They showed the difference between migration path from a classic client from a previous BC version to the Cloud, and the full process of C/AL to AL code upgrade, conversion to extensions, and data migration.
 
-For practical guidance on DotNet re-implementation, they shared examples and resources available at https://bcility.com/bctechdays/.
+The most common issues they encountered during the upgrades are server files, DotNet, keys, modified standard functions, report dataset modifications, modified table relations, system tables, direct printing, SQL access, RunOnClient, and obsolete functionality.
 
-After completing the upgrade, they emphasized the importance of verifying key elements, such as pages, reports, data integrity, master data input, and running automated tests to ensure a smooth transition.
+For practical DotNet re-implementation tips in use-cases like XML, Stream, HTTP, TempBlob, and others, they shared examples that you can find at: https://bcility.com/bctechdays/
 
-They also highlighted the limitations that extensions may introduce, as not all properties can be extended compared to traditional code customizations.
+Once the upgrade is complete, the most important parts to verify are pages, reports, data, master data input, and running the automated tests.
 
-In conclusion, they stressed that the complexity of customizations determines the best approach, whether it's targeting the cloud directly or opting for an intermediate step like OnPrem. With the Universal Code Initiative imposing penalties for non-optimized code, there is a growing motivation to become SaaS ready.
+They emphasized the limits that extensions bring, as not every property can be extended compared to code customizations of NAV.
+
+The key takeaway is that the complexity of customizations determines the best approach, whether it's targeting the cloud directly or opting for an intermediate step like staying on BC OnPrem. With the Universal Code Initiative imposing penalties for non-optimized code, there is a growing motivation to become SaaS ready.
