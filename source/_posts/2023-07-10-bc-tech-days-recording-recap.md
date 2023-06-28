@@ -1,0 +1,57 @@
+---
+layout: post
+title: "BC Tech Days Recordings Recap"
+date: 2022-07-10 08:00:00
+comments: false
+categories: bctechdays
+image: /images/bctechdays2023.svg
+---
+Another edition of BC Tech Days has concluded. Unfortunatelly I couldn't make it this year, but "luckily all sessions are recorded!". <br><br> That's what we all say, but who then actually takes the time to watch any of them? Not many. <br><br>We all love learning new things, but it's not really surprising that it's hard to find the 29 hours to watch all the sessions and the keynote recording.<br><br> This year, that's exactly what I did. I went through every recording, and wrote a summary of each session, to give everyone who missed the live event a better understanding of what was actually shared and give you an easier time deciding which of the recording you want to watch. I've grouped the sessions, to make it easier for you to find the sessions worth watching if you're only interested in a specific area.
+
+## List of sessions
+### Opening Keynote
+### AI 
+- Microsoft Presents: Introducing Microsoft Dynamics 365 Copilot
+- Smarter Apps in Less Time: Copilot and ChatGPT Integration for BC Developers
+
+### Power Platform
+- Microsoft Presents: What's new in Power Platform development: Power Automate and workflows
+- How to connect Power Virtual Agent and Business Central
+- Connecting to Dataverse: do's, don'ts, and how not to make all your data public by accident
+- Microsoft Presents: Introducing flexible Power App solutions for Business Central
+
+### Integrations
+- API best practices
+- Azure Functions Deep Dive for Dynamics 365 Business Central developers: present and future
+
+### Upgrade
+- Microsoft Presents: What's new in cloud migration and upgrade
+- Challenges and Best practices for upgrading to the latest Business Central on Cloud
+
+### Client
+- Microsoft Presents: What's new in Business Central clients for AL developers
+- Microsoft Presents: Ease permission management in your applications, levering the latest permission system enhancements
+- Business Central Reporting demystified
+
+### Maintainance
+- Feature Management for Continuous Delivery
+- Microsoft Presents: Unlock the Power of AL extension toolset: A detailed overview of AL code debugging and navigation
+- Testability - The Hammer and the Nail
+- Microsoft Presents: Demystifying AppSource development
+- Microsoft Presents: Locking in AL: Runtime and explicit AL control
+
+### Coding
+- Microsoft Presents: What's new in AL
+- The System App in examples. How to develop more with less lines of code
+- The Power of Interfaces: Unleashing Their Full Potential in AL
+
+### Interesting
+- Experiments for BC - Wasm? Codespaces? Linux? Wtf!
+- Microsoft Presents: Lessons learned from migrating to .NET Core
+
+## Opening Keynote
+The keynote consisted of Microsoft sharing their focus in upcoming months, which is obviously AI, showing off what they've shipped in the most recent release wave and as it has became the norm, they had the "From the Lab" sections, where they share what's in the workshop for the future. I really liked the thought that Evgenij shared, that 6 months ago, Vincent showed some cool new features in the Lab section, saying that these may or may not end up in product, and now, the customers can already use them. <br> <br>
+Vincent showed the video about the copilot in Business Central, talked about Microsoft's vision for the feature, and the general pros of BC.<br>
+Evgenij demoed the Analysis mode, Power Automate flows from BC, Adaptive Cards for sharing in Teams, External Business Events, demoed the Power App example that connects to BC, and shown how AL developers can start playing around with Azure OpenAI.<br>
+Steffen shared the updates for developers, the new AL Explorer, code actions for transitioning to the new page action syntax, demoed the copilot for writing code, using AL-Go for GitHub for CI/CD and AI in Business Central Telemetry Power BI App.<br>
+Vincent that shared where we're at with Open-Source BaseApp project, move to the Application Foundation component, Base App structure, and moved on to "From the Lab" section where he introduction namespaces in AL, presented Copilot X and its chat feature for code explaination and unit test proposals, recording page actions for automating UI interactions, shared what are the investment areas for the future releases and announced the Developer Certification that's coming soon
