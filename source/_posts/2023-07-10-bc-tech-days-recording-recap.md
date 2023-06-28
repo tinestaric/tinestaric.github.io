@@ -50,8 +50,20 @@ Another edition of BC Tech Days has concluded. Unfortunatelly I couldn't make it
 - Microsoft Presents: Lessons learned from migrating to .NET Core
 
 ## Opening Keynote
+### Presenters: Vincent, Evgenij and Steffen <br>
 The keynote consisted of Microsoft sharing their focus in upcoming months, which is obviously AI, showing off what they've shipped in the most recent release wave and as it has became the norm, they had the "From the Lab" sections, where they share what's in the workshop for the future. I really liked the thought that Evgenij shared, that 6 months ago, Vincent showed some cool new features in the Lab section, saying that these may or may not end up in product, and now, the customers can already use them. <br> <br>
 Vincent showed the video about the copilot in Business Central, talked about Microsoft's vision for the feature, and the general pros of BC.<br>
 Evgenij demoed the Analysis mode, Power Automate flows from BC, Adaptive Cards for sharing in Teams, External Business Events, demoed the Power App example that connects to BC, and shown how AL developers can start playing around with Azure OpenAI.<br>
-Steffen shared the updates for developers, the new AL Explorer, code actions for transitioning to the new page action syntax, demoed the copilot for writing code, using AL-Go for GitHub for CI/CD and AI in Business Central Telemetry Power BI App.<br>
-Vincent that shared where we're at with Open-Source BaseApp project, move to the Application Foundation component, Base App structure, and moved on to "From the Lab" section where he introduction namespaces in AL, presented Copilot X and its chat feature for code explaination and unit test proposals, recording page actions for automating UI interactions, shared what are the investment areas for the future releases and announced the Developer Certification that's coming soon
+Steffen shared the updates for developers, the new AL Explorer, code actions for transitioning to the new page action syntax, demoed the copilot for writing code, using AL-Go for GitHub for CI/CD and AI in Business Central Telemetry Power BI App.<br><br>
+Vincent took the stage again, to share where we're at with Open-Source BaseApp project, move to the Application Foundation component, Base App structure, and moved on to "From the Lab" section where he introduction namespaces in AL, presented Copilot X and its chat feature for code explanation and unit test proposals, recording page actions for automating UI interactions, shared what are the investment areas for the future releases and announced the Developer Certification that's coming soon
+
+## Challenges and Best practices for upgrading to the latest Business Central on Cloud
+### Presenters: Stefan and Nemanja<br>
+Stefan and Nemanja took to the stage to present why and how to move to the cloud and what challenges can we expect during the process. <br>
+They've shown when is the right moment to upgrade, paying attention to; is your version not supported, do you want the new features, is the code base is easy or difficult to upgrade, how big is your database, how important are the customizations for your business processes, are add-ons already SaaS supported or is the WebClient "good enough" for you.<br><br>
+They've shown the difference between migrating from a classic client to BC Online, or from a BC version to the Cloud, and the full process of C/AL to AL code upgrade, conversion to extensions and data migration.<br>
+The most common issues they've encountered during the upgrades are; Server Files, DotNet, keys, modified standard functions, report dataset modifications, modified table relations, system tables, direct printing, SQL access, RunOnClient and obsolete functionality. <br>
+For DotNet re-implementation tips in use-cases like XML, Stream, HTTP, TempBlob and others, they shared examples that you can find at: https://bcility.com/bctechdays/ <br>
+Once the upgrade is complete, the most important parts to verify are: Pages, Reports, data, master data input, and running the automated tests.
+They emphasized the limits  that extensions bring, as not every property can be extended as was the case in the days of code customizations.<br>
+The key take-away is that the complexity of customizations dictate if you should target Cloud or OnPrem as an intermediate step, but with the Universal Code Initiative adding penalities for non-optimized code, the motivation for getting SaaS ready is there. 
