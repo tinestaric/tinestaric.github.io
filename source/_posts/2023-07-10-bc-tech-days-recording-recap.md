@@ -51,11 +51,15 @@ Another edition of BC Tech Days has concluded. Unfortunatelly I couldn't make it
 
 ## Opening Keynote
 ### Presenters: Vincent, Evgenij and Steffen <br>
-The keynote consisted of Microsoft sharing their focus in upcoming months, which is obviously AI, showing off what they've shipped in the most recent release wave and as it has became the norm, they had the "From the Lab" sections, where they share what's in the workshop for the future. I really liked the thought that Evgenij shared, that 6 months ago, Vincent showed some cool new features in the Lab section, saying that these may or may not end up in product, and now, the customers can already use them. <br> <br>
-Vincent showed the video about the copilot in Business Central, talked about Microsoft's vision for the feature, and the general pros of BC.<br>
-Evgenij demoed the Analysis mode, Power Automate flows from BC, Adaptive Cards for sharing in Teams, External Business Events, demoed the Power App example that connects to BC, and shown how AL developers can start playing around with Azure OpenAI.<br>
-Steffen shared the updates for developers, the new AL Explorer, code actions for transitioning to the new page action syntax, demoed the copilot for writing code, using AL-Go for GitHub for CI/CD and AI in Business Central Telemetry Power BI App.<br><br>
-Vincent took the stage again, to share where we're at with Open-Source BaseApp project, move to the Application Foundation component, Base App structure, and moved on to "From the Lab" section where he introduction namespaces in AL, presented Copilot X and its chat feature for code explanation and unit test proposals, recording page actions for automating UI interactions, shared what are the investment areas for the future releases and announced the Developer Certification that's coming soon
+The keynote consisted of Microsoft sharing their focus in the upcoming months, which is obviously AI, showing off what they've shipped in the most recent release wave. As it has become the norm, they had the "From the Lab" sections, where they share what's in the workshop for the future. I really liked the thought that Evgenij shared, that 6 months ago, at the previous TechDays, Vincent showed some cool new features in the Lab section, saying that these may or may not end up in the product, and now, the customers can already use them.
+
+Vincent showed the video about the copilot in Business Central, talked about Microsoft's vision for the feature, and the general pros of BC.
+
+Evgenij demoed the Analysis mode, Power Automate flows from BC, Adaptive Cards for sharing in Teams, External Business Events, demoed the Power App example that connects to BC, and showed how AL developers can start playing around with Azure OpenAI.
+
+Steffen shared the updates for developers, the new AL Explorer, code actions for transitioning to the new page action syntax, demoed the copilot for writing code, using AL-Go for GitHub for CI/CD, and AI in Business Central Telemetry Power BI App.
+
+Vincent took the stage again, to share where we're at with the Open-Source BaseApp project, move to the Application Foundation component, Base App structure, and moved on to the "From the Lab" section. Now these "may or may not come to the product", but here's what was presented: introduction to namespaces in AL, Copilot X and its chat feature for code explanation and unit test proposals and page step recording for automating UI interactions. He then shared what the investment areas are for future releases, and announced the Developer Certification that's coming soon (fall 2023).
 
 ## Challenges and Best practices for upgrading to the latest Business Central on Cloud
 ### Presenters: Stefan and Nemanja<br>
