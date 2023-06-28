@@ -63,11 +63,16 @@ Vincent took the stage again, to share where we're at with the Open-Source BaseA
 
 ## Challenges and Best practices for upgrading to the latest Business Central on Cloud
 ### Presenters: Stefan and Nemanja<br>
-Stefan and Nemanja took to the stage to present why and how to move to the cloud and what challenges can we expect during the process. <br>
-They've shown when is the right moment to upgrade, paying attention to; is your version not supported, do you want the new features, is the code base is easy or difficult to upgrade, how big is your database, how important are the customizations for your business processes, are add-ons already SaaS supported or is the WebClient "good enough" for you.<br><br>
-They've shown the difference between migrating from a classic client to BC Online, or from a BC version to the Cloud, and the full process of C/AL to AL code upgrade, conversion to extensions and data migration.<br>
-The most common issues they've encountered during the upgrades are; Server Files, DotNet, keys, modified standard functions, report dataset modifications, modified table relations, system tables, direct printing, SQL access, RunOnClient and obsolete functionality. <br>
-For DotNet re-implementation tips in use-cases like XML, Stream, HTTP, TempBlob and others, they shared examples that you can find at: https://bcility.com/bctechdays/ <br>
-Once the upgrade is complete, the most important parts to verify are: Pages, Reports, data, master data input, and running the automated tests.
-They emphasized the limits  that extensions bring, as not every property can be extended as was the case in the days of code customizations.<br>
-The key take-away is that the complexity of customizations dictate if you should target Cloud or OnPrem as an intermediate step, but with the Universal Code Initiative adding penalities for non-optimized code, the motivation for getting SaaS ready is there. 
+Stefan and Nemanja took the stage to present the benefits and challenges of moving to the cloud. They highlighted the factors to consider when deciding to upgrade, such as version support, access to new features, code base complexity, database size, importance of customizations, and AddOn SaaS compatibility.
+
+During the session, they discussed the different migration paths, including transitioning from a classic client to BC Online and upgrading from a previous BC version to the cloud. They provided a comprehensive overview of the process, covering C/AL to AL code upgrade, extension conversion, and data migration.
+
+Throughout the upgrades, they encountered common issues, including server files, DotNet implementation, key management, modified standard functions, report dataset modifications, table relation adjustments, system table considerations, direct printing challenges, SQL access handling, RunOnClient usage, and obsolete functionality.
+
+For practical guidance on DotNet re-implementation, they shared examples and resources available at https://bcility.com/bctechdays/.
+
+After completing the upgrade, they emphasized the importance of verifying key elements, such as pages, reports, data integrity, master data input, and running automated tests to ensure a smooth transition.
+
+They also highlighted the limitations that extensions may introduce, as not all properties can be extended compared to traditional code customizations.
+
+In conclusion, they stressed that the complexity of customizations determines the best approach, whether it's targeting the cloud directly or opting for an intermediate step like OnPrem. With the Universal Code Initiative imposing penalties for non-optimized code, there is a growing motivation to become SaaS ready.
