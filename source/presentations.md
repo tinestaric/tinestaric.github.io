@@ -11,6 +11,7 @@ Here's a list of the presentations I did through the years with attached slides,
     - **Your Copilot Bill is about to explode: Choose wisely** as a webinar for [Areopa][areopa]
 - 2026-11
     - **Your Copilot Bill Is About to Explode: Choose Wisely** as a session at [BizSource Event 26][bizsource26] in Belgrade: [presentation][bizsource26billpress]
+    - **We all have agents, now what?** as a session at [Companial Connect Italy][companialconnectitaly]: [presentation][companial26connectitalypress]
     - **Agent Series - How AI is Changing Solution Architecture** with Roberto Corella as a webinar for [Companial][companialhome]: [webinar page][agentseriesarchitecture]
 - 2026-10
     - **Tvoj problem ni model, ampak ogrodje** as a session at the Alumni EF event "AI v praksi" at Ekonomska fakulteta, Ljubljana: [presentation][ef26press]
@@ -20,6 +21,8 @@ Here's a list of the presentations I did through the years with attached slides,
         - Panelist: **Diversity That Works: Best Practices from the Dynamics Channel**: [session link][emea26diversity]
         - Panelist: **The Next AL Developer: Coder, Architect, or Agent Manager?**: [session link][emea26nextal]
     - Technical reviewer for the book [**Copilots and Agents for Dynamics 365 Business Central**][copilotsagentsbook] by Packt
+- 2026-08
+    - **Steps towards agentic development** as a session at [DUG Adriatic Ljubljana][duga26]: [presentation][duga26stepspress]
 - 2026-07
     - **Agents aren't magic: How they really work in practice** as a session for Comsol: [presentation][companial26agentspress]
     - **Copilot is just a fancy autocomplete... (vol. 2)** as a session for Comsol: [presentation][companial26copilotpress]
@@ -311,3 +314,6 @@ Here's a list of the presentations I did through the years with attached slides,
 [ef26press]: https://github.com/tinestaric/BC-Sessions/raw/Master/2026/Other/Tvoj%20problem%20ni%20model%20ampak%20ogrodje-AlumniEF.pdf
 [bizsource26]: https://bizsourceug.com/en/events/bizsource-ug-event-26
 [bizsource26billpress]: https://github.com/tinestaric/BC-Sessions/raw/Master/2026/BizSource/Your%20Copilot%20Bill%20Is%20About%20to%20Explode-BizSource.pdf
+[duga26]: https://www.dugadriatic.group/dug-adriatic-ljubljana-avgust-2026/
+[duga26stepspress]: https://github.com/tinestaric/BC-Sessions/raw/Master/2026/DUGA/Steps%20towards%20agentic%20development-DUGA.pdf
+[companial26connectitalypress]: https://github.com/tinestaric/BC-Sessions/raw/Master/2026/Companial/We%20all%20have%20agents%20now%20what-CompanialConnect.pdf
